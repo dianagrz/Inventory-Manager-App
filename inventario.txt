@@ -1,0 +1,18 @@
+Nombre: Taza
+Precio: 50.0
+Era: Lover
+Stock: 1
+DESCRIPCIÓN
+Prenda: false
+Piezas: 1.0
+Distribuidor: Lover
+
+Nombre: Playera
+Precio: 500.0
+Era: Red
+Stock: 6
+DESCRIPCIÓN
+Prenda: false
+Piezas: 1.0
+Distribuidor: Red
+
